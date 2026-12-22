@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>10.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>SuperGiantCrops</AssemblyName>
+    <RootNamespace>SuperGiantCrops</RootNamespace>
+    <Version>1.0.0</Version>
+    <ModFolderName>SuperGiantCrops</ModFolderName>
+    <EnableModDeploy>true</EnableModDeploy>
+    <EnableModZip>true</EnableModZip>
+    <!-- The mod build package auto-detects the game on Windows. On this WSL setup, point it at the Windows Steam install. -->
+    <GamePath Condition="'$(GamePath)' == '' and Exists('/mnt/c/Program Files (x86)/Steam/steamapps/common/Stardew Valley/Stardew Valley.dll')">/mnt/c/Program Files (x86)/Steam/steamapps/common/Stardew Valley</GamePath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.4.0" />
+  </ItemGroup>
+</Project>

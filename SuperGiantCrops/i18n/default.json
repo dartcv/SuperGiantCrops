@@ -1,0 +1,15 @@
+{
+  "mod.loaded": "SuperGiantCrops loaded: 5x5 crops coexist with vanilla 3x3 giant crops; spawn chance {{chance}}% per 5x5 grid per night, base drops {{minDrops}}-{{maxDrops}}, health {{health}}.",
+  "config.normalized": "Some invalid values in config.json were corrected and saved.",
+  "common.disabled": "disabled",
+  "command.usage": "Usage: sgc <info|reload|spawn <cauliflower|melon|pumpkin|powdermelon|qifruit>>",
+  "command.info": "SuperGiantCrops v{{version}}: 5x5, spawn chance {{chance}}% per 5x5 grid per night (vanilla 3x3 giant crops still grow at 1%), base drops {{minDrops}}-{{maxDrops}}, bonus gold-quality drops: {{bonus}}, health {{health}}.",
+  "command.reload.done": "Configuration reloaded. Spawn chance {{chance}}% per 5x5 grid per night, base drops {{minDrops}}-{{maxDrops}}, health {{health}}.",
+  "command.unknown": "Unknown subcommand '{{arg}}'. {{usage}}",
+  "command.spawn.usage": "Usage: sgc spawn <cauliflower|melon|pumpkin|powdermelon|qifruit>",
+  "command.spawn.not_in_world": "Load a save first.",
+  "command.spawn.host_only": "Only the host player can spawn super giant crops in multiplayer.",
+  "command.spawn.unknown_crop": "Unknown crop '{{crop}}'. Valid crops: Cauliflower, Melon, Pumpkin, Powdermelon, QiFruit.",
+  "command.spawn.no_room": "There isn't enough room above you to place a 5x5 super giant crop.",
+  "command.spawn.done": "Spawned a 5x5 {{crop}} super giant crop above you. It has {{health}} health."
+}

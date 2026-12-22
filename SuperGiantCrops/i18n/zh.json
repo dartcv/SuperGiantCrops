@@ -1,0 +1,15 @@
+{
+  "mod.loaded": "SuperGiantCrops 已加载：5x5 超级巨大作物与原版 3x3 巨大作物并存；每晚每块 5x5 候选田生成概率 {{chance}}%，基础掉落 {{minDrops}}-{{maxDrops}}，生命 {{health}}。",
+  "config.normalized": "config.json 中有无效的配置值，已自动修正并保存。",
+  "common.disabled": "已关闭",
+  "command.usage": "用法：sgc <info|reload|spawn <cauliflower|melon|pumpkin|powdermelon|qifruit>>",
+  "command.info": "SuperGiantCrops v{{version}}：5x5，每晚每块 5x5 候选田生成概率 {{chance}}%（原版 3x3 巨大作物仍以 1% 生成），基础掉落 {{minDrops}}-{{maxDrops}}，额外金质掉落：{{bonus}}，生命 {{health}}。",
+  "command.reload.done": "配置已重新加载。每晚每块 5x5 候选田生成概率 {{chance}}%，基础掉落 {{minDrops}}-{{maxDrops}}，生命 {{health}}。",
+  "command.unknown": "未知子命令“{{arg}}”。{{usage}}",
+  "command.spawn.usage": "用法：sgc spawn <cauliflower|melon|pumpkin|powdermelon|qifruit>",
+  "command.spawn.not_in_world": "请先加载一个存档。",
+  "command.spawn.host_only": "多人游戏中只有主机玩家可以生成超级巨大作物。",
+  "command.spawn.unknown_crop": "未知作物“{{crop}}”。可用作物：Cauliflower、Melon、Pumpkin、Powdermelon、QiFruit。",
+  "command.spawn.no_room": "你上方没有足够的空间放置 5x5 的超级巨大作物。",
+  "command.spawn.done": "已在你上方生成一株 5x5 的 {{crop}} 超级巨大作物，生命值为 {{health}}。"
+}

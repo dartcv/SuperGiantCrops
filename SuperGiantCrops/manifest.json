@@ -1,0 +1,9 @@
+{
+  "Name": "SuperGiantCrops",
+  "Author": "Mingx",
+  "Version": "1.0.0",
+  "Description": "Adds rarer, more rewarding 5x5 super giant crops alongside vanilla 3x3 giant crops.",
+  "UniqueID": "Mingx.SuperGiantCrops",
+  "EntryDll": "SuperGiantCrops.dll",
+  "MinimumApiVersion": "4.0.0"
+}
